@@ -1,0 +1,10 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root { --c:#0F6E6A; --a:#F7942A; }
+body { @apply bg-[#F4F6F8] font-sans text-slate-800; }
+input, select { @apply w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-base; }
+.btn { @apply rounded-xl bg-teal px-4 py-2 font-bold text-white disabled:bg-slate-300; }
+.awning { height:14px; background:radial-gradient(circle at 14px 0,var(--a) 13px,transparent 14px) 0 0/56px 14px, radial-gradient(circle at 14px 0,#fff 13px,transparent 14px) 28px 0/56px 14px; }
+.ticker { display:inline-block; padding-inline-start:100%; animation:ticker 18s linear infinite; }
+@keyframes ticker { to { transform:translateX(100%) } }
+.wheel { background:conic-gradient(var(--c) 0 60deg,var(--a) 0 120deg,var(--c) 0 180deg,var(--a) 0 240deg,var(--c) 0 300deg,var(--a) 0); }
+@media (prefers-reduced-motion:reduce) { .ticker { animation:none; padding:0 } }
